@@ -82,7 +82,7 @@ sudo apt install ffmpeg
 
 ```bash
 # Clone and enter the directory
-cd video_analasys_claude_agent_sdk
+cd video-editor-powered-by-claude
 
 # Create a Python 3.11 virtual environment
 python3.11 -m venv venv
